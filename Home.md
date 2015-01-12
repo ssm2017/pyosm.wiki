@@ -53,3 +53,16 @@ use simlinks for config files
 
 [[pyosm.ini file|pyosm.ini]]
 
+    source /opt/pyvenv/bin/activate
+    pip install tmuxp
+    deactivate
+    nano /opt/opensim/pyosmd
+
+[[pyosmd file|pyosm]]
+
+    nano /opt/opensim/pyosm_daemon
+
+[[pyosm_daemon file|pyosm_daemon]]
+
+    ln -s /opt/opensim/pyosmd /etc/init.d/
+    service pyosmd start
