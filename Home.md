@@ -1,8 +1,10 @@
 Welcome to the pyosm wiki!
 
 # Requirements #
- - tmux > 1.8
+ - tmux > 1.8 [tmux compilation procedure](https://gist.github.com/niun/9804349)
  - python 2.7
+
+OpenSim.ini file must not be indented.
 
 # Installation #
 
