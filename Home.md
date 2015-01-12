@@ -45,10 +45,5 @@ use simlinks for config files
     mkdir /etc/pyosm
     nano /etc/pyosm/pyosm.ini
 
-pyosm.ini
-    [Server]
-    HostName = 0.0.0.0
-    Port = 8008
-    Password = abcd
-    UrlDuration = 120
+[[pyosm.ini file|pyosm.ini]]
 
