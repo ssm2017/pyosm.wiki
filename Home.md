@@ -1,5 +1,9 @@
 Welcome to the pyosm wiki!
 
+# Requirements #
+ - tmux > 1.8
+ - python 2.7
+
 # Installation #
 
 ## Folders organization ##
