@@ -58,7 +58,7 @@ use simlinks for config files
     deactivate
     nano /opt/opensim/pyosmd
 
-[[pyosmd file|pyosm]]
+[[pyosmd file|pyosmd]]
 
     nano /opt/opensim/pyosm_daemon
 
