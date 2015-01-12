@@ -32,7 +32,7 @@ use simlinks for config files
     rm Regions.ini
     ln -s ../../etc/Regions.ini .
 
-OpenSim.exe.config
+[[OpenSim.exe.config file|OpenSim.exe.config]]
 
 
 ## Debian 7 ##
