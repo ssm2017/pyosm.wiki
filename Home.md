@@ -57,10 +57,12 @@ use simlinks for config files
     pip install tmuxp
     deactivate
     nano /opt/opensim/pyosmd
+    chmod +x /opt/opensim/pyosmd
 
 [[pyosmd file|pyosmd]]
 
     nano /opt/opensim/pyosm_daemon
+    chmod +x /opt/opensim/pyosm_daemon
 
 [[pyosm_daemon file|pyosm_daemon]]
 
